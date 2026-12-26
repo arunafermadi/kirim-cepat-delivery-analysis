@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local data (jangan upload dataset mentah jika tidak perlu)
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
